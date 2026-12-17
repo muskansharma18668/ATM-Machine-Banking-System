@@ -1,0 +1,10 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+atm_database.db
+*.db
+.streamlit/secrets.toml
+.env
